@@ -1,0 +1,18 @@
+[package]
+name = "core-domain"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+serde.workspace = true
+thiserror.workspace = true
+argon2.workspace = true
+hmac.workspace = true
+sha2.workspace = true
+subtle.workspace = true
+getrandom.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
