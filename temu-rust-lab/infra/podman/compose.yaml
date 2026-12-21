@@ -1,0 +1,54 @@
+services:
+  postgres:
+    image: docker.io/library/postgres:18
+    ports:
+      - "127.0.0.1:5432:5432"
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-veloza}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-veloza_lab_dev}
+      POSTGRES_DB: ${POSTGRES_DB:-veloza_lab}
+    volumes:
+      - pg18_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$${POSTGRES_USER}\" -d \"$${POSTGRES_DB}\""]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  valkey:
+    image: docker.io/valkey/valkey:9.2
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - valkey_data:/data
+    healthcheck:
+      test: ["CMD", "valkey-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  seaweedfs:
+    image: docker.io/chrislusf/seaweedfs:latest
+    command: "server -s3 -s3.port=8333 -ip.bind=0.0.0.0 -dir=/data"
+    ports:
+      - "127.0.0.1:8333:8333"
+      - "127.0.0.1:9333:9333"
+    volumes:
+      - seaweed_data:/data
+
+  toxiproxy:
+    image: ghcr.io/shopify/toxiproxy:2.11.0
+    profiles: ["chaos"]
+    ports:
+      - "127.0.0.1:8474:8474"
+
+  mobsf:
+    image: docker.io/opensecurity/mobile-security-framework-mobsf:latest
+    profiles: ["audit"]
+    ports:
+      - "127.0.0.1:8000:8000"
+
+volumes:
+  pg18_data:
+  valkey_data:
+  seaweed_data:

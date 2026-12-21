@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #ffffff;
+  --color-accent-primary: #fb7701;
+  --color-promo-top-green: #0c5c30;
+  --color-promo-top-dark: #000000;
+  --color-header-green: #0aa450;
+  --color-trust-green: #0f873d;
+  --color-promo-lime: #9ef08a;
+  --color-flash-red: #e02e24;
+  --color-seller-star: #6f3bc7;
+  --color-urgency: #e85a0c;
+  --color-peach-banner: #fff4e8;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f5f5f5;
+  --color-border-subtle: #e0e0e0;
+  --color-price-muted: #9a9a9a;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #666666;
+  --color-overlay-modal: rgba(0, 0, 0, 0.60);
+  --color-overlay-dropdown: rgba(0, 0, 0, 0.50);
+}
+
+:root,
+[data-theme="temu-lab"] {
+  --color-background: #ffffff;
+  --color-accent-primary: #fb7701;
+  --color-promo-top-green: #0c5c30;
+  --color-promo-top-dark: #000000;
+  --color-header-green: #0aa450;
+  --color-trust-green: #0f873d;
+  --color-promo-lime: #9ef08a;
+  --color-flash-red: #e02e24;
+  --color-seller-star: #6f3bc7;
+  --color-urgency: #e85a0c;
+  --color-peach-banner: #fff4e8;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f5f5f5;
+  --color-border-subtle: #e0e0e0;
+  --color-price-muted: #9a9a9a;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #666666;
+  --color-overlay-modal: rgba(0, 0, 0, 0.60);
+  --color-overlay-dropdown: rgba(0, 0, 0, 0.50);
+}
+
+[data-theme="veloza-arena"] {
+  --color-background: #F5F1E8;
+  --color-accent-primary: #fb7701;
+  --color-promo-top-green: #0c5c30;
+  --color-promo-top-dark: #000000;
+  --color-header-green: #0aa450;
+  --color-trust-green: #0f873d;
+  --color-promo-lime: #9ef08a;
+  --color-flash-red: #e02e24;
+  --color-seller-star: #6f3bc7;
+  --color-urgency: #e85a0c;
+  --color-peach-banner: #fff4e8;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #FAF7F1;
+  --color-border-subtle: #D8D0C0;
+  --color-price-muted: #9a9a9a;
+  --color-text-primary: #1C1B18;
+  --color-text-secondary: #666666;
+  --color-overlay-modal: rgba(0, 0, 0, 0.60);
+  --color-overlay-dropdown: rgba(0, 0, 0, 0.50);
+}
