@@ -1,0 +1,166 @@
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-accent-primary: #fb7701;
+  --color-accent-primary-hover: #e06700;
+  --color-promo-top-green: #06331b;
+  --color-promo-top-dark: #000000;
+  --color-header-green: #0aa450;
+  --color-header-green-fg: #ffffff;
+  --color-trust-green: #0f873d;
+  --color-promo-lime: #9ef08a;
+  --color-flash-red: #e02e24;
+  --color-seller-star: #6f3bc7;
+  --color-urgency: #e85a0c;
+  --color-peach-banner: #fff4e8;
+  --color-surface: #ffffff;
+  --color-surface-page: #ffffff;
+  --color-surface-muted: #f5f5f5;
+  --color-border-subtle: #e0e0e0;
+  --color-price-muted: #9a9a9a;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #666666;
+  --color-on-accent: #ffffff;
+  --color-on-dark: #ffffff;
+  --color-search-btn-bg: #222222;
+  --color-search-btn-fg: #ffffff;
+  --color-border-on-dark: rgba(255, 255, 255, 0.24);
+  --color-surface-tint-dark: rgba(255, 255, 255, 0.14);
+  --color-badge-local-bg: #e9f7ef;
+  --color-badge-local-fg: #0f873d;
+  --color-skeleton: #ececec;
+  --color-swatch-obsidian: #1f1f24;
+  --color-swatch-sand: #d8cab4;
+  --color-swatch-forest: #1f5c3e;
+  --color-swatch-terracotta: #d66432;
+  --color-swatch-slate: #5b6978;
+  --color-swatch-pearl: #f0eee9;
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.1);
+
+  --overlay-modal: rgba(0, 0, 0, 0.6);
+  --overlay-menu: rgba(0, 0, 0, 0.5);
+}
+
+:root[data-theme="temu-lab"],
+[data-theme="temu-lab"] {
+  --color-accent-primary: #fb7701;
+  --color-accent-primary-hover: #e06700;
+  --color-promo-top-green: #06331b;
+  --color-promo-top-dark: #000000;
+  --color-header-green: #0aa450;
+  --color-header-green-fg: #ffffff;
+  --color-trust-green: #0f873d;
+  --color-promo-lime: #9ef08a;
+  --color-flash-red: #e02e24;
+  --color-seller-star: #6f3bc7;
+  --color-urgency: #e85a0c;
+  --color-peach-banner: #fff4e8;
+  --color-surface: #ffffff;
+  --color-surface-page: #ffffff;
+  --color-surface-muted: #f5f5f5;
+  --color-border-subtle: #e0e0e0;
+  --color-price-muted: #9a9a9a;
+  --color-text-primary: #1a1a1a;
+  --color-text-secondary: #666666;
+  --color-on-accent: #ffffff;
+  --color-on-dark: #ffffff;
+  --color-search-btn-bg: #222222;
+  --color-search-btn-fg: #ffffff;
+  --color-border-on-dark: rgba(255, 255, 255, 0.24);
+  --color-surface-tint-dark: rgba(255, 255, 255, 0.14);
+  --color-badge-local-bg: #e9f7ef;
+  --color-badge-local-fg: #0f873d;
+  --color-skeleton: #ececec;
+  --color-swatch-obsidian: #1f1f24;
+  --color-swatch-sand: #d8cab4;
+  --color-swatch-forest: #1f5c3e;
+  --color-swatch-terracotta: #d66432;
+  --color-swatch-slate: #5b6978;
+  --color-swatch-pearl: #f0eee9;
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.1);
+
+  --overlay-modal: rgba(0, 0, 0, 0.6);
+  --overlay-menu: rgba(0, 0, 0, 0.5);
+}
+
+:root[data-theme="veloza-arena"],
+[data-theme="veloza-arena"] {
+  --color-accent-primary: #1c1b18;
+  --color-accent-primary-hover: #33312c;
+  --color-promo-top-green: #2c2924;
+  --color-promo-top-dark: #1c1b18;
+  --color-header-green: #ebe4d5;
+  --color-header-green-fg: #1c1b18;
+  --color-trust-green: #2f5d3f;
+  --color-promo-lime: #d8e8c8;
+  --color-flash-red: #9c2f24;
+  --color-seller-star: #4e3f6e;
+  --color-urgency: #9a481c;
+  --color-peach-banner: #efe9dc;
+  --color-surface: #ffffff;
+  --color-surface-page: #f5f1e8;
+  --color-surface-muted: #ebe4d5;
+  --color-border-subtle: #d8d0c0;
+  --color-price-muted: #787062;
+  --color-text-primary: #1c1b18;
+  --color-text-secondary: #5c564b;
+  --color-on-accent: #ffffff;
+  --color-on-dark: #ffffff;
+  --color-search-btn-bg: #1c1b18;
+  --color-search-btn-fg: #ffffff;
+  --color-border-on-dark: rgba(255, 255, 255, 0.22);
+  --color-surface-tint-dark: rgba(28, 27, 24, 0.08);
+  --color-badge-local-bg: #e3ebdf;
+  --color-badge-local-fg: #2f5d3f;
+  --color-skeleton: #e3dccb;
+  --color-swatch-obsidian: #1c1b18;
+  --color-swatch-sand: #cfc2aa;
+  --color-swatch-forest: #2f5d3f;
+  --color-swatch-terracotta: #9a481c;
+  --color-swatch-slate: #5c564b;
+  --color-swatch-pearl: #ede7db;
+  --shadow-card-hover: 0 8px 24px rgba(28, 27, 24, 0.08);
+
+  --overlay-modal: rgba(0, 0, 0, 0.6);
+  --overlay-menu: rgba(0, 0, 0, 0.5);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface-page);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .catalog-grid-item-perf {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 360px;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
